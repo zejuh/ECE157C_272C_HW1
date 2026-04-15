@@ -10,7 +10,7 @@ from openai import OpenAI
 # ── LLM Configuration ──────────────────────────────────────────────
 _API_KEY = os.environ.get(
     "DASHSCOPE_API_KEY",
-    "sk-bf85ac3a17ea424db31e74742bc42961",
+    "",
 )
 _BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 _MODEL = "qwen3.6-plus"
